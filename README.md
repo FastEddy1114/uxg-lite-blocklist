@@ -1,3 +1,5 @@
+# **** NO LONGER NEEDED VERSION 11.X OF UNIFI NETWORK APPLICATION SUPPORTS DYNAMIC LISTS NATIVELY **** #
+
 # Dynamic IP/CIDR Blocklist for the Unifi UXG-Lite router
 
 Having a UXG-Lite I wanted to create a script that kept a daily dynamic blocklist updated
